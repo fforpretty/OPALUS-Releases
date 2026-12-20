@@ -4,7 +4,7 @@
 
 面向小说与长文作者的 Windows 桌面写作与知识工作台。
 
-**本仓库只发布安装包与发行说明，不包含应用程序源代码。**
+官方安装包与发行说明发布于此。
 
 ---
 
@@ -44,7 +44,7 @@
 
 A Windows desktop writing and knowledge workspace for novelists and long-form writers.
 
-**This repository publishes installers only.** Application source code is not included.
+Official installers and release notes are published here.
 
 ### Download
 

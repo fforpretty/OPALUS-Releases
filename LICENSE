@@ -1,13 +1,10 @@
-OPALUS Proprietary Software License (Binary Distribution)
+OPALUS Software License
 
 Copyright (c) 2026 OPALUS
 
-This repository distributes pre-built OPALUS application installers
-for end users. Source code is not provided in this repository.
-
-Permission is granted to download and use the official installers
-published in this repository’s GitHub Releases for personal or
-internal use, subject to any terms shown in the application and on
+Permission is granted to download and use the official OPALUS installers
+published in this repository’s GitHub Releases for personal or internal
+use, subject to any terms shown in the application and on
 https://opalus.ink.
 
 You may not reverse engineer, decompile, or redistribute modified

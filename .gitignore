@@ -1,0 +1,8 @@
+# Installers belong on GitHub Releases, not in git history
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.zip
+.DS_Store
+Thumbs.db

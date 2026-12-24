@@ -6,3 +6,7 @@
 *.zip
 .DS_Store
 Thumbs.db
+
+# Generated release asset (upload to GitHub Releases only)
+latest.json
+

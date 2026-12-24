@@ -19,7 +19,8 @@
 
 ### Notes
 
-- Still Early Access: no Authenticode code signing (SmartScreen may warn); no full cloud sync.
+- Still Early Access: no Authenticode code signing (SmartScreen may warn).
+- **OPALUS does not provide real-time cloud sync.** You may save encrypted backup packages to your own Google Drive and restore them when needed.
 - First updater-capable install may need a manual setup once; later versions can update in-app when `latest.json` is published with the Release.
 
 ---
@@ -43,5 +44,6 @@
 
 ### 说明
 
-- 仍为 Early Access：无 Authenticode 代码签名（SmartScreen 可能提示）；无完整云同步。
+- 仍为 Early Access：无 Authenticode 代码签名（SmartScreen 可能提示）。
+- **OPALUS 不提供实时云同步。** 你可以选择将加密备份包保存到自己的 Google Drive，并在需要时恢复。
 - 首次具备更新能力的安装可能需手动装一次；之后在 Release 附带 `latest.json` 时可应用内更新。

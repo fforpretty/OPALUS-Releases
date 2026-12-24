@@ -2,9 +2,9 @@
 
 [English](#english) | [简体中文](#简体中文)
 
-面向小说与长文作者的 Windows 桌面写作与知识工作台。
+面向小说与长文作者的 Windows 桌面写作与知识工作台（含 Early Access **故事演绎 / Story Simulation**）。
 
-官方安装包与发行说明发布于此。
+官方安装包与发行说明发布于此。最新版本：**v0.6.0**。
 
 ---
 
@@ -15,7 +15,7 @@
 ### 下载
 
 1. 打开 [Releases](https://github.com/fforpretty/OPALUS-Releases/releases)
-2. 下载最新的 **`OPALUS_*_x64-setup.exe`**（Windows x64）
+2. 下载 **`OPALUS_0.6.0_x64-setup.exe`**（或最新的 `OPALUS_*_x64-setup.exe`，Windows x64）
 3. 运行安装程序
 
 未签名安装包可能触发 Windows SmartScreen：确认来自本仓库官方 Release 后，可选择 **更多信息 → 仍要运行**。
@@ -42,14 +42,14 @@
 
 ## English
 
-A Windows desktop writing and knowledge workspace for novelists and long-form writers.
+A Windows desktop writing and knowledge workspace for novelists and long-form writers (includes Early Access **Story Simulation**).
 
-Official installers and release notes are published here.
+Official installers and release notes are published here. Latest: **v0.6.0**.
 
 ### Download
 
 1. Open [Releases](https://github.com/fforpretty/OPALUS-Releases/releases)
-2. Download the latest **`OPALUS_*_x64-setup.exe`** (Windows x64)
+2. Download **`OPALUS_0.6.0_x64-setup.exe`** (or the latest `OPALUS_*_x64-setup.exe`, Windows x64)
 3. Run the installer
 
 The build is unsigned. If SmartScreen appears, use **More info → Run anyway** only if you trust this official Release.

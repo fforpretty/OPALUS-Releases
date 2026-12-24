@@ -4,7 +4,7 @@
 
 面向小说与长文作者的 Windows 桌面写作与知识工作台（含 Early Access **故事演绎 / Story Simulation**）。
 
-官方安装包与发行说明发布于此。最新版本：**v0.6.0**。
+官方安装包与发行说明发布于此。最新版本：**v0.6.1**。
 
 ---
 
@@ -15,7 +15,7 @@
 ### 下载
 
 1. 打开 [Releases](https://github.com/fforpretty/OPALUS-Releases/releases)
-2. 下载 **`OPALUS_0.6.0_x64-setup.exe`**（或最新的 `OPALUS_*_x64-setup.exe`，Windows x64）
+2. 下载 **`OPALUS_0.6.1_x64-setup.exe`**（或最新的 `OPALUS_*_x64-setup.exe`，Windows x64）
 3. 运行安装程序
 
 未签名安装包可能触发 Windows SmartScreen：确认来自本仓库官方 Release 后，可选择 **更多信息 → 仍要运行**。
@@ -29,6 +29,7 @@
 
 - Early Access：功能与稳定性仍在迭代
 - 写作与知识库可本地使用；账号与加密云备份为可选
+- 应用内更新：Release 需附带 **`latest.json`**（与安装包同发）
 - 官网：[https://opalus.ink](https://opalus.ink)
 - 隐私权政策：[https://opalus.ink/privacy.html](https://opalus.ink/privacy.html)
 
@@ -44,12 +45,12 @@
 
 A Windows desktop writing and knowledge workspace for novelists and long-form writers (includes Early Access **Story Simulation**).
 
-Official installers and release notes are published here. Latest: **v0.6.0**.
+Official installers and release notes are published here. Latest: **v0.6.1**.
 
 ### Download
 
 1. Open [Releases](https://github.com/fforpretty/OPALUS-Releases/releases)
-2. Download **`OPALUS_0.6.0_x64-setup.exe`** (or the latest `OPALUS_*_x64-setup.exe`, Windows x64)
+2. Download **`OPALUS_0.6.1_x64-setup.exe`** (or the latest `OPALUS_*_x64-setup.exe`, Windows x64)
 3. Run the installer
 
 The build is unsigned. If SmartScreen appears, use **More info → Run anyway** only if you trust this official Release.
@@ -63,6 +64,7 @@ The build is unsigned. If SmartScreen appears, use **More info → Run anyway** 
 
 - Early Access — features and stability are still evolving
 - Writing and knowledge work locally; account and encrypted cloud backup are optional
+- In-app updates: each Release should include **`latest.json`** alongside the installer
 - Website: [https://opalus.ink](https://opalus.ink)
 - Privacy: [https://opalus.ink/privacy.html](https://opalus.ink/privacy.html)
 

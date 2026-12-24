@@ -1,0 +1,11 @@
+{
+  "version": "0.6.1",
+  "notes": "In-app updates, close to system tray, Active|Archived toggles.\n\n应用内更新、关闭时收到托盘、进行中|已归档切换。",
+  "pub_date": "2026-12-24T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/fforpretty/OPALUS-Releases/releases/download/v0.6.1/OPALUS_0.6.1_x64-setup.exe",
+      "signature": "<paste full contents of OPALUS_0.6.1_x64-setup.exe.sig here>"
+    }
+  }
+}
